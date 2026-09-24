@@ -1,0 +1,5 @@
+.DS_Store
+files/**
+logs/**
+pkg/**
+src/**

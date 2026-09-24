@@ -1,0 +1,8 @@
+**/output
+**/test_R?
+example
+sender_log_file?
+voipclients
+access.log
+__pycache__
+*.DS_Store

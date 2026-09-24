@@ -1,0 +1,27 @@
+# --- intermediate build objects (the built binaries themselves are tracked) ---
+D-ITG-*/src/**/*.o
+D-ITG-*/src/**/*.a
+
+# --- local environments and third-party builds (recreated by install.sh) ---
+aioquic/env/
+aioquic/qlog/
+aioquic/examples/htdocs/bulk_file.bin
+vcpkg/
+itu-p1203/
+
+# --- experiment outputs, datasets and analysis results ---
+testbed/output/
+testbed/final_csvs/
+testbed/htdocs/
+testbed/*.csv
+testbed/voipclients
+testbed/sender_log_file*
+testbed/access.log
+
+# --- misc ---
+__MACOSX/
+__pycache__/
+*.pyc
+*.bin
+.DS_Store
+.claude/

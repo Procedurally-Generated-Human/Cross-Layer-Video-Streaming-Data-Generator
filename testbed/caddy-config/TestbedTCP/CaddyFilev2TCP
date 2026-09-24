@@ -1,0 +1,10 @@
+www.godashbed.org:443 {
+ 	tls ../godash-vod/http/certs/cert.pem ../godash-vod/http/certs/key.pem
+  	encode gzip
+  	root * /var/www/html
+  	file_server
+  	log {
+		output file         ./output/caddy_access.log
+		format single_field common_log
+	}
+}
