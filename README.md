@@ -263,9 +263,7 @@ you need them.
 
 If you use this testbed or its data in your work, please cite the paper:
 
-> Mohammad Parsa Toopchinezhad, Jashanjot Singh Sidhu, and Abdelhak Bentaleb.
-> *Seeing Through the Stack: Cross-Layer Observability and Forecasting in Video Streaming.*
-> ACM SIGMETRICS 2027, to appear.
+> Coming soon
 
 BibTeX and DOI: pending.
 
