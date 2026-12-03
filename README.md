@@ -8,7 +8,8 @@ same clock: queue statistics every millisecond, qlogs, and one line per segment 
 each player.
 
 This is the code behind the paper *Seeing Through the Stack: Cross-Layer Observability and
-Forecasting in Video Streaming* (ACM SIGMETRICS 2027, see [Citation](#citation)).
+Forecasting in Video Streaming* (ACM SIGMETRICS 2027, [doi:10.1145/3857380](https://doi.org/10.1145/3857380);
+see [Citation](#citation)).
 The video players and the Mininet orchestration are built on the goDASH player and
 goDASHbed testbed from University College Cork.
 
@@ -263,9 +264,31 @@ you need them.
 
 If you use this testbed or its data in your work, please cite the paper:
 
-> Coming soon
+> Mohammad Parsa Toopchinezhad, Jashanjot Singh Sidhu, and Abdelhak Bentaleb. 2026.
+> *Seeing Through the Stack: Cross-Layer Observability and Forecasting in Video Streaming.*
+> Proc. ACM Meas. Anal. Comput. Syst. 10, 3, Article 77 (December 2026), 37 pages.
+> https://doi.org/10.1145/3857380
 
-BibTeX and DOI: pending.
+```bibtex
+@article{10.1145/3857380,
+author = {Toopchinezhad, Mohammad Parsa and Sidhu, Jashanjot Singh and Bentaleb, Abdelhak},
+title = {Seeing Through the Stack: Cross-Layer Observability and Forecasting in Video Streaming},
+year = {2026},
+issue_date = {December 2026},
+publisher = {Association for Computing Machinery},
+address = {New York, NY, USA},
+volume = {10},
+number = {3},
+url = {https://doi.org/10.1145/3857380},
+doi = {10.1145/3857380},
+abstract = {Video streaming dominates Internet traffic and is controlled by tightly coupled feedback loops across the application, transport, and network layers. Despite this coupling, most measurement and prediction studies consider only a single layer in isolation, leaving cross-layer predictability poorly understood. In this paper, we address this observability gap by presenting a measurement-driven study of cross-layer predictability in video streaming systems. We construct a large-scale, tightly synchronized dataset spanning application, transport, and network layer signals under realistic adaptive streaming workloads. Using this dataset, we compare single-layer and cross-layer forecasting across streaming and network metrics such as throughput, stall-related behavior, and RTT, across prediction horizons spanning milliseconds to seconds. This comparison reveals that single-layer visibility fundamentally limits predictability at longer horizons, whereas cross-layer models reduce mean absolute error by up to 26\% and the relative frequency of severe mispredictions by up to 35\%. Underlying these gains, we find a clear layer-to-horizon tradeoff: short-term behavior is dominated by application-layer state, whereas longer-term predictability increasingly depends on transport- and network-layer dynamics. Finally, we show that these predictability gains translate into improved control: when integrated into adaptive bitrate (ABR) selection, cross-layer predictive ABR improves normalized QoE by up to 15\% over application-only ABR by suppressing rebuffering-driven failures.},
+journal = {Proc. ACM Meas. Anal. Comput. Syst.},
+month = dec,
+articleno = {77},
+numpages = {37},
+keywords = {cross-layer, video streaming, quic, forecasting, machine learning}
+}
+```
 
 The players and the Mininet orchestration build on goDASH and goDASHbed, whose authors
 ask that the following also be cited:
